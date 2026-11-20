@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <title>Olhar Sem Barreiras · Demonstração de leitura</title>
+    <link rel="stylesheet" href="reading.css">
+    <script src="reading.js" defer></script>
+</head>
+<body>
+    <a class="skip" href="#content">Pular para o conteúdo</a>
+    <header>
+        <nav aria-label="Idiomas desta demonstração">
+            <a href="#portugues" lang="pt-BR">Português</a>
+            <a href="#english" lang="en">English</a>
+        </nav>
+    </header>
+    <main id="content" tabindex="-1">
+        <h1>Preferências de leitura</h1>
+        <section id="preferences" aria-labelledby="preferences-title" hidden>
+            <h2 id="preferences-title">Ajustes · <span lang="en">Settings</span></h2>
+            <button type="button" aria-pressed="false" data-preference="large">Texto maior · <span lang="en">Larger text</span></button>
+            <button type="button" aria-pressed="false" data-preference="contrast">Alto contraste · <span lang="en">High contrast</span></button>
+            <button type="button" aria-pressed="false" data-preference="pause">Pausar movimento · <span lang="en">Pause motion</span></button>
+        </section>
+        <section id="portugues">
+            <h2>Conteúdo sempre disponível</h2>
+            <p>Esta passagem é fictícia. O texto, os títulos e a navegação funcionam com o HTML da página. Use os controles acima, se disponíveis, para ajustar a leitura.</p>
+        </section>
+        <section id="english" lang="en">
+            <h2>Reading stays available</h2>
+            <p>This passage is fictional. The text, headings, and navigation work through the page's HTML. Use the controls above, when available, to adjust the reading experience.</p>
+        </section>
+        <div class="motion-sample" aria-hidden="true"></div>
+    </main>
+</body>
+</html>
